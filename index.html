@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yu Chen (陈语) — research and selected publications on network topology identification, distributed observation, and power systems.">
+  <title>Yu Chen | 陈语</title>
+  <link rel="icon" href="images/hust_logo.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <style>
+    /* Layout adapted from chenci107/index.html. */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #222;
+      font: 400 16px/1.5 "Titillium Web", Verdana, Helvetica, sans-serif;
+    }
+
+    a, summary {
+      color: #1772d0;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    a:hover, a:focus-visible, summary:hover, summary:focus-visible {
+      color: #af5910;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 20px 0 24px;
+      font-size: 38px;
+      font-weight: 400;
+      text-align: center;
+    }
+
+    .profile {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+      gap: 40px;
+      align-items: start;
+      padding: 0 20px 24px;
+    }
+
+    .profile-photo {
+      text-align: center;
+    }
+
+    .profile-photo img {
+      display: block;
+      width: 100%;
+      max-width: 185px;
+      height: auto;
+      margin: 0 auto 10px;
+      border-radius: 15px;
+    }
+
+    .profile-text p {
+      margin: 0 0 12px;
+      text-align: justify;
+    }
+
+    hr {
+      height: 1px;
+      margin: 0;
+      border: 0;
+      background: linear-gradient(to right, transparent, #666, transparent);
+    }
+
+    h2 {
+      margin: 14px 0 4px;
+      padding: 0 20px;
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .publication-note {
+      margin: 0 0 4px;
+      padding: 0 20px;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .publication {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      gap: 30px;
+      align-items: center;
+      padding: 15px;
+    }
+
+    .publication figure {
+      margin: 0;
+      text-align: center;
+    }
+
+    .publication img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 170px;
+      object-fit: contain;
+    }
+
+    figcaption {
+      margin-top: 5px;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    .publication h3 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .publication p {
+      margin: 3px 0 0;
+    }
+
+    .paper-award {
+      color: red;
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    .paper-links {
+      margin-top: 6px;
+    }
+
+    .paper-links > span {
+      margin: 0 4px;
+      color: #666;
+    }
+
+    .abstract, .abstract summary {
+      display: inline;
+    }
+
+    .abstract summary {
+      cursor: pointer;
+    }
+
+    .abstract summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .abstract p {
+      margin-top: 6px;
+    }
+
+    footer {
+      margin: 20px 15px 4px;
+      text-align: right;
+      font-size: 14px;
+      color: #555;
+    }
+
+    @media (max-width: 620px) {
+      main {
+        padding: 14px;
+      }
+
+      h1 {
+        margin-top: 12px;
+        font-size: 32px;
+      }
+
+      .profile, .publication {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+      }
+
+      .profile {
+        padding: 0 8px 18px;
+      }
+
+      .profile-photo img {
+        max-width: 135px;
+      }
+
+      h2, .publication-note {
+        padding: 0 8px;
+      }
+
+      .publication {
+        padding: 14px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Yu Chen | <span lang="zh-CN">陈语</span></h1>
+      <div class="profile">
+        <div class="profile-photo">
+          <a href="images/chenyu.jpeg">
+            <img src="images/chenyu.jpeg" width="1563" height="2187" alt="Portrait of Yu Chen">
+          </a>
+          <a href="mailto:chenyuu@hust.edu.cn">Email</a>
+          <span aria-hidden="true"> | </span>
+          <a href="https://scholar.google.com/citations?hl=zh-CN&amp;tzom=-480&amp;user=QNPCl_EAAAAJ">Google Scholar</a>
+        </div>
+        <div class="profile-text">
+          <p>I received the B.S. degree in electrical engineering and automation from Wuhan
+            University of Technology, Wuhan, China, in 2021, and the M.S. degree from the
+            School of Artificial Intelligence and Automation, Huazhong University of Science
+            and Technology, Wuhan, China, in 2024. I am currently pursuing the Ph.D. degree
+            with the School of Artificial Intelligence and Automation, Huazhong University
+            of Science and Technology.</p>
+          <p>My research interests include state estimation and topology identification of
+            distributed network systems.</p>
+        </div>
+      </div>
+    </header>
+
+    <hr>
+    <section aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Selected Publications</h2>
+      <p class="publication-note">* Corresponding author</p>
+
+      <article class="publication" id="multiple-line-outages" aria-labelledby="multiple-line-outages-title">
+        <figure>
+          <a href="images/02_fig1_communication-and-power-topology.png">
+            <img src="images/02_fig1_communication-and-power-topology.png" width="2312" height="1332" loading="lazy"
+                 alt="The upper layer connects observers and the lower layer connects power buses.">
+          </a>
+          <figcaption>Fig. 1. Communication and power grid topologies</figcaption>
+        </figure>
+        <div>
+          <h3 id="multiple-line-outages-title"><a href="https://ieeexplore.ieee.org/document/10329571">Distributed Finite-Time Observer for Multiple Line Outages Detection in Power Systems</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup>, Guanghui Wen, Yan-Wu Wang<br>
+            <cite>IEEE Transactions on Systems, Man, and Cybernetics: Systems, 54(3), 1768–1778 (2024)</cite></p>
+          <div class="paper-links">
+            <a href="data/Distributed%20Finite-Time%20Observer%20for%20Multiple%20Line%20Outages%20Detection%20in%20Power%20Systems.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://ieeexplore.ieee.org/document/10329571">IEEE</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Fast detection of power line outages is critical for maintaining the stable operation of the power
+                system. The aim of this article is to address the real time detection problem of multiple line
+                outages in power systems. To effectively tackle the high-computational complexity issues
+                associated with traditional approaches, we propose a multiple line outages detection algorithm
+                that utilizes a distributed finite-time observer. The proposed method utilizes only local
+                measurements and information from neighboring buses to update local observer for each bus. The
+                proposed observer is mathematically proven to converge in a finite time, ensuring rapid detection
+                of multiple line outages. Finally, simulation results demonstrate the effectiveness and rapidity
+                of the proposed detection algorithm.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="finite-time-topology-identification" aria-labelledby="finite-time-topology-identification-title">
+        <figure>
+          <a href="images/01_fig1_distributed-observation.png">
+            <img src="images/01_fig1_distributed-observation.png" width="5177" height="2128"
+                 alt="Sensors feed distributed observers that compare the original and response networks.">
+          </a>
+          <figcaption>Fig. 1. Distributed observation framework</figcaption>
+        </figure>
+        <div>
+          <h3 id="finite-time-topology-identification-title"><a href="https://spj.science.org/doi/10.34133/cbsystems.0092?referrer=https%3A%2F%2Fwww.google.com%2F">Finite-Time Topology Identification of Delayed Complex Dynamical Networks and Its Application</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup>, Yuzhen Qin<br>
+            <cite>Cyborg and Bionic Systems, 5, 0092 (2024)</cite></p>
+          <div class="paper-links">
+            <a href="data/Finite-Time%20Topology%20Identification%20of%20Delayed%20Complex%20Dynamical%20Networks%20and%20Its%20Application.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://spj.science.org/doi/10.34133/cbsystems.0092?referrer=https%3A%2F%2Fwww.google.com%2F">website</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>To understand the functional behaviors of systems built on networks, it is essential to determine
+                the uncertain topology of these networks. Traditional synchronization-based topology
+                identification methods generally converge asymptotically or exponentially, resulting in their
+                inability to give timely identification results. The finite-time stability theory is adopted in
+                this paper with the aim of addressing the problem of fast identification of uncertain topology in
+                networks. A novel finite-time topology observer is proposed to achieve finite-time topology
+                identification and synchronization of general complex dynamical networks with time delay and
+                second-order dynamical networks with time delay and nonlinear coupling. In addition, the proposed
+                finite-time identification method is applied to power grids to address the problem of fast
+                detection of line outages. Finally, 2 numerical experiments are provided to demonstrate the
+                effectiveness and rapidity of the proposed finite-time identification method.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="line-outages-with-uncertain-parameters" aria-labelledby="line-outages-with-uncertain-parameters-title">
+        <figure>
+          <a href="images/03_fig2_uncertain-network-outage.png">
+            <img src="images/03_fig2_uncertain-network-outage.png" width="2464" height="927" loading="lazy"
+                 alt="Two grid configurations show the same uncertain parameters, with disconnected lines indicated by dashed red lines.">
+          </a>
+          <figcaption>Fig. 2. Transmission line outages with uncertain parameters</figcaption>
+        </figure>
+        <div>
+          <h3 id="line-outages-with-uncertain-parameters-title"><a href="https://ieeexplore.ieee.org/document/10772640">Distributed Finite-Time Observer for Rapid Detection of Multiple Line Outages in Transmission Networks With Uncertain Parameters</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup>, Guanghui Wen, Yan-Wu Wang<br>
+            <cite>IEEE Transactions on Control of Network Systems, 12(1), 596–608 (2025)</cite></p>
+          <div class="paper-links">
+            <a href="data/Distributed%20Finite-Time%20Observer%20for%20Rapid%20Detection%20of%20Multiple%20Line%20Outages%20in%20Transmission%20Networks%20With%20Uncertain%20Parameters.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://ieeexplore.ieee.org/document/10772640">IEEE</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Fast line outages detection is crucial for the safe operation of power systems. This article
+                proposes a novel algorithm for detecting multiple line outages (MLOs) using a distributed
+                finite-time observer, which overcomes the limitations of existing methods that rely on
+                difficult-to-obtain information, such as rotor inertia and damping ratio. The proposed algorithm
+                relies solely on local measurements and information from neighbors to update each node’s local
+                observer. Rigorous mathematical analysis validates that the finite-time observer can converge in
+                finite time, facilitating rapid identification of MLOs. Numerical experiments demonstrate the
+                algorithm’s rapidity and scalability.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="line-outages-under-dos" aria-labelledby="line-outages-under-dos-title">
+        <figure>
+          <a href="images/05_fig1_dos-and-line-outages.png">
+            <img src="images/05_fig1_dos-and-line-outages.png" width="4318" height="1501" loading="lazy"
+                 alt="The diagram distinguishes interrupted measurement communication from disconnected transmission lines.">
+          </a>
+          <figcaption>Fig. 1. Communication disruptions and physical line outages</figcaption>
+        </figure>
+        <div>
+          <h3 id="line-outages-under-dos-title"><a href="https://ieeexplore.ieee.org/document/11494804">Distributed Finite-Time Observer for Rapid Detection of Multiple Line Outages in Power Systems Under DoS Attacks</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup>, Wenqu Li, Yan-Wu Wang<br>
+            <cite>IEEE Transactions on Automation Science and Engineering, 23, 8736–8749 (2026)</cite></p>
+          <div class="paper-links">
+            <a href="data/Distributed%20Finite-Time%20Observer%20for%20Rapid%20Detection%20of%20Multiple%20Line%20Outages%20in%20Power%20Systems%20Under%20DoS%20Attacks.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://ieeexplore.ieee.org/document/11494804">IEEE</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Power systems are vulnerable not only to physical faults but also to cyberattacks, which can
+                prevent the communication network from receiving measurement information from bus sensors during
+                such incidents. Therefore, the rapid detection of power line outages (LOs) is crucial for
+                maintaining the stability of the power system in the presence of denial-of-service (DoS) attacks.
+                This paper introduces a real-time multiple LOs (Multi-LOs) detection algorithm based on a novel
+                distributed finite-time observer. Unlike existing observers designed for Multi-LOs detection that
+                depend on secure communication services, the proposed observer can detect Multi-LOs within a
+                finite time, even in the presence of DoS attacks and voltage uncertainties. A comprehensive
+                mathematical analysis establishes the upper bound for the settling time of estimation errors and
+                demonstrates that the proposed distributed observer converges within a finite time during DoS
+                attacks, thereby enabling timely detection of Multi-LOs. Simulation results further validate the
+                effectiveness and robustness of the proposed Multi-LOs detection algorithm.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="multilink-partial-identification" aria-labelledby="multilink-partial-identification-title">
+        <figure>
+          <a href="images/09_fig3_regulated-and-auxiliary-networks.png">
+            <img src="images/09_fig3_regulated-and-auxiliary-networks.png" width="3823" height="1532" loading="lazy"
+                 alt="Selected nodes in the original network are regulated and paired with nodes in an auxiliary network.">
+          </a>
+          <figcaption>Fig. 3. Original, regulated, and auxiliary networks</figcaption>
+        </figure>
+        <div>
+          <h3 id="multilink-partial-identification-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6037459">Finite-time convergent partial identification in multilink delayed complex networks via generalized synchronization</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup>, Wenqu Li, Yan-Wu Wang<br>
+            <cite>Communications in Nonlinear Science and Numerical Simulation, 162, 110424 (2026)</cite></p>
+          <div class="paper-links">
+            <a href="data/Finite-time%20convergent%20partial%20identification%20in%20multilink%20delayed%20complex%20networks%20via%20generalized%20synchronization.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6037459">website</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Topology identification in complex dynamical networks (CDNs) is crucial for understanding their
+                evolution and functionalities. Traditional methods typically rely on complete synchronization,
+                requiring prior knowledge of system parameters or only ensuring asymptotic convergence.
+                Additionally, they necessitate controllers on all nodes and often fail under inner
+                synchronization. To address these issues, this paper proposes a finite-time partial topology
+                identification framework based on generalized synchronization and pinning mechanisms for multilink
+                delayed complex networks (MDCNs), applicable to scenarios with known or unknown node parameters.
+                By introducing regulation mechanisms into the original MDCN and constructing an auxiliary network
+                comprising an equal number of isolated nodes as those targeted in the original MDCN, generalized
+                synchronization between networks can be achieved in a finite time, enabling accurate partial
+                identification. These approaches avoid the reliance of the linear independence condition (LIC) and
+                allow for finite-time partial identification. Compared to existing methods, our approaches
+                demonstrate faster convergence, greater scalability, and improved robustness to unknown node
+                parameters. Finally, numerical simulations further validate their effectiveness.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="stochastic-multiplex-identification" aria-labelledby="stochastic-multiplex-identification-title">
+        <figure>
+          <a href="images/06_fig2_stochastic-multiplex-identification.png">
+            <img src="images/06_fig2_stochastic-multiplex-identification.png" width="4997" height="1368" loading="lazy"
+                 alt="The network diagrams distinguish target nodes, other nodes, and the links to be identified.">
+          </a>
+          <figcaption>Fig. 2. Original and response networks for partial identification</figcaption>
+        </figure>
+        <div>
+          <h3 id="stochastic-multiplex-identification-title"><a href="https://link.springer.com/article/10.1007/s11071-026-12349-3">Finite-time approaches for partial identification of topology and parameters in stochastic multiplex delayed complex networks</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup>, Jing-Zhe Xu, Yan-Wu Wang<br>
+            <cite>Nonlinear Dynamics, 114, 568 (2026)</cite></p>
+          <div class="paper-links">
+            <a href="data/Finite-time%20approaches%20for%20partial%20identification%20of%20topology%20and%20parameters%20in%20stochastic%20multiplex%20delayed%20complex%20networks.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://link.springer.com/article/10.1007/s11071-026-12349-3">website</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Topology identification plays a key role in understanding and controlling complex dynamical
+                networks (CDNs). However, existing topology identification methods generally require prior
+                knowledge of system parameters or only guarantee asymptotic convergence, while also facing
+                challenges including node parameter uncertainties, large-scale deployment constraints, nonlinear
+                couplings, and multiple links. To address these issues, this paper proposes a unified finite-time
+                framework for partial topology identification and parameter estimation in stochastic multiplex
+                delayed complex networks (SMDCNs). By leveraging synchronization mechanisms, including complete
+                synchronization and generalized synchronization, the proposed approaches are able to reconstruct
+                the partial uncertain network topology and node parameters solely based on the state information
+                in finite time, avoiding the requirement for prior knowledge or slow convergence of existing
+                methods. Furthermore, it is proved that the state error and identification error converge to zero
+                in finite time by employing finite time stability theory. Finally, the effectiveness of the
+                proposed approaches is demonstrated through numerical experiments.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="power-grid-finite-time-observer" aria-labelledby="power-grid-finite-time-observer-title">
+        <figure>
+          <a href="images/08_algorithm1_finite-time-outage-algorithm.png">
+            <img src="images/08_algorithm1_finite-time-outage-algorithm.png" width="2572" height="1344" loading="lazy"
+                 alt="The algorithm shows the observer update, estimation, and outage decision stages.">
+          </a>
+          <figcaption>Algorithm 1. Finite-time detection of multiple line outages</figcaption>
+        </figure>
+        <div>
+          <h3 id="power-grid-finite-time-observer-title"><a href="https://ieeexplore.ieee.org/abstract/document/10115367">Distributed Multiple Line-Outages Detection in Power Grid With Finite Time Observer</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu, Yaowen Yu, Bo Wang, Wei Yao, Haiguang Liu, Rusi Chen, Dahu Li<br>
+            <cite>IEEE International Conference on Cyborg and Bionic Systems (CBS), 196–201 (2023).</cite>
+            <strong class="paper-award">Best Student Paper Award</strong></p>
+          <div class="paper-links">
+            <a href="data/Distributed%20Multiple%20Line-Outages%20Detection%20in%20Power%20Grid.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://ieeexplore.ieee.org/abstract/document/10115367">IEEE</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Multiple line-outages detection is an important and meaningful research task for power grid
+                security. In this paper, we model the power grid as a distributed complex network and obtain real
+                time power data from phase measurenment units (PMUs). A novel distributed multiple line-outages
+                detection algorithm is proposed, in which each bus sensor receives data from its neighbor buses.
+                By constructing a virtual finite time observer network, the topology variation of power grid can
+                be detected in finite time. Finally, simulation results based on IEEE9 bus system show that the
+                proposed algorithm is effective to detect line-outages in real time.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="multiweighted-topology-identification" aria-labelledby="multiweighted-topology-identification-title">
+        <figure>
+          <a href="images/10_fig1_pinning-controlled-nodes.png">
+            <img src="images/10_fig1_pinning-controlled-nodes.png" width="1949" height="692" loading="lazy"
+                 alt="Selected nodes are controlled to reconstruct part of the multiweighted network topology.">
+          </a>
+          <figcaption>Fig. 1. Pinned nodes and the response network</figcaption>
+        </figure>
+        <div>
+          <h3 id="multiweighted-topology-identification-title"><a href="https://link.springer.com/chapter/10.1007/978-981-95-8435-2_11">Partial Topology Identification in Multiweighted Complex Dynamical Networks Based on Generalized Synchronization</a></h3>
+          <p><strong>Yu Chen</strong>, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup><br>
+            <cite>Chinese Conference on Swarm Intelligence and Cooperative Control, 120–132 (2026)</cite></p>
+          <div class="paper-links">
+            <a href="data/multiweighted-topology-identification-ccsicc.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://link.springer.com/chapter/10.1007/978-981-95-8435-2_11">website</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Topology identification plays a critical role in understanding and controlling complex dynamical
+                networks (CDNs). However, most current research focuses on identifying global topological
+                structures based on complete synchronization techniques, which impose stringent requirements for
+                identical network configurations. Furthermore, in certain scenarios, we may only be interested in
+                partial topology information of CDNs. This paper proposes a unified framework for partial topology
+                identification and parameter estimation in multiweighted complex dynamical networks (MCDNs). By
+                leveraging a generalized synchronization mechanism, the proposed method constructs a response MCDN
+                through appropriately designed controllers, topology observers, and parameter estimators, enabling
+                the reconstruction of unknown partial network topology and node parameters. This approach can also
+                be extended to infer the complete topological structure of networks. Numerical simulation results
+                validate the effectiveness of the proposed theoretical framework.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="distributed-energy-storage" aria-labelledby="distributed-energy-storage-title">
+        <figure>
+          <a href="images/07_figure2_storage-cps-architecture.png">
+            <img src="images/07_figure2_storage-cps-architecture.png" width="3204" height="2238" loading="lazy"
+                 alt="The diagram connects the demand-side management center, the information-layer agents, and the physical storage units.">
+          </a>
+          <figcaption>Fig. 2. Cyber-physical architecture for a storage aggregator</figcaption>
+        </figure>
+        <div>
+          <h3 id="distributed-energy-storage-title"><a href="https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1412379/full">CPS-based power tracking control for distributed energy storage aggregator in demand-side management</a></h3>
+          <p>Xin Jin, Tingzhe Pan, Hongxuan Luo, Yifan Zhang, Hongyu Zou, Wenyu Gao, <strong>Yu Chen<sup aria-label="Corresponding author">*</sup></strong><br>
+            <cite>Frontiers in Energy Research, 12, 1412379 (2024)</cite></p>
+          <div class="paper-links">
+            <a href="data/CPS-based%20power%20tracking%20control%20for%20distributed%20energy%20storage%20aggregator%20in%20demand-side%20management.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1412379/full">website</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>The deployment of distributed energy storage on the demand side has significantly enhanced the
+                flexibility of power systems. However, effectively controlling these large-scale and
+                geographically dispersed energy storage devices remains a major challenge in demand-side
+                management. In this paper, we propose a CPS-based framework for controlling a distributed energy
+                storage aggregator (DESA) in demand-side management. Within this framework, a distributed power
+                tracking control algorithm is designed to ensure both power tracking and state-of-charge (SoC)
+                balancing among the energy storage units (ESUs) within the DESA. The proposed algorithm utilizes a
+                distributed observation-based approach that relies solely on local communication. It is
+                demonstrated that the algorithm achieves power tracking convergence within a fixed time, while
+                asymptotically achieving SoC balancing when assuming a connected communication network among the
+                storage units. To validate the theoretical analysis and demonstrate the effectiveness of the
+                proposed control strategy, an example scenario comprising six ESUs is presented.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="online-voltage-regulation" aria-labelledby="online-voltage-regulation-title">
+        <figure>
+          <a href="images/04_algorithm1_gradient-estimation-algorithm.png">
+            <img src="images/04_algorithm1_gradient-estimation-algorithm.png" width="2571" height="2516" loading="lazy"
+                 alt="The algorithm updates its gradient estimate from changes in voltage and control inputs.">
+          </a>
+          <figcaption>Algorithm 1. Adaptive gradient estimation</figcaption>
+        </figure>
+        <div>
+          <h3 id="online-voltage-regulation-title"><a href="https://ieeexplore.ieee.org/document/11180771">Model-Free Robust Online Feedback Optimization for Voltage Regulation in Distribution Grids</a></h3>
+          <p>Wenqu Li, Zhi-Wei Liu<sup aria-label="Corresponding author">*</sup>, <strong>Yu Chen</strong>, Yan-Wu Wang<br>
+            <cite>IEEE Transactions on Industrial Informatics, 21(12), 9879–9888 (2025)</cite></p>
+          <div class="paper-links">
+            <a href="data/Model-Free%20Robust%20Online%20Feedback%20Optimization%20for%20Voltage%20Regulation%20in%20Distribution%20Grids.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="https://ieeexplore.ieee.org/document/11180771">IEEE</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary>abstract</summary>
+              <p>Voltage regulation in distribution grids often suffers uncertainties such as model mismatches and
+                parameter changes due to the installation of renewable energy sources. This article proposes a
+                model-free robust online feedback optimization (OFO) framework that addresses these challenges. By
+                reformulating the classical optimization problem into an incremental input form under box
+                constraints, an OFO method that solely relies on measurement data is developed. To handle unknown
+                input–output constraint relationships, an adaptive forgetting factor least-squares algorithm for
+                gradient estimation is adopted, which can swiftly track the gradient information. Sound
+                theoretical proof is laid out to show the convergence property of the proposed method. Simulations
+                using a modified IEEE 22-bus system and real distribution grid data validate the proposed method’s
+                effectiveness and robustness.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication" id="ice-storage-ddpg" lang="zh-CN" aria-labelledby="ice-storage-ddpg-title">
+        <figure>
+          <a href="images/11_fig1_ice-storage-ddpg.png">
+            <img src="images/11_fig1_ice-storage-ddpg.png" width="2170" height="1011" loading="lazy"
+                 alt="图中展示 Actor、Critic、目标网络及样本更新路径。">
+          </a>
+          <figcaption>图 1. 冰蓄冷空调运行优化的 DDPG 算法框架</figcaption>
+        </figure>
+        <div>
+          <h3 id="ice-storage-ddpg-title"><a href="http://www.kzgc.com.cn/CN/10.14107/j.cnki.kzgc.20210209">基于 DDPG 算法的冰蓄冷空调系统运行策略优化</a></h3>
+          <p>万典典，刘智伟<sup aria-label="通讯作者">*</sup>，<strong>陈语</strong>，池明<br>
+            <cite>控制工程, 29(3), 441–446 (2022)</cite></p>
+          <div class="paper-links">
+            <a href="data/%E5%9F%BA%E4%BA%8E%20DDPG%20%E7%AE%97%E6%B3%95%E7%9A%84%E5%86%B0%E8%93%84%E5%86%B7%E7%A9%BA%E8%B0%83%E7%B3%BB%E7%BB%9F%E8%BF%90%E8%A1%8C%E7%AD%96%E7%95%A5%E4%BC%98%E5%8C%96.pdf">PDF</a>
+            <span aria-hidden="true">|</span>
+            <a href="http://www.kzgc.com.cn/CN/10.14107/j.cnki.kzgc.20210209">website</a>
+            <span aria-hidden="true">|</span>
+            <details class="abstract">
+              <summary lang="en">abstract</summary>
+              <p>空调的不合理运行会增加建筑物总能耗，加大电网峰谷负荷差，影响电网的安全运行。针对此问题，提出一种基于深度确定性策略梯度(deep deterministic policy gradient, DDPG)算法的冰蓄冷空调系统运行策略优化方法，以平滑冰蓄冷空调系统的功率曲线和降低系统运行费用为目标，求解各个时刻制冷主机和蓄冰槽的运行功率。通过仿真实验分析 DDPG 算法的性能，结果表明，该方法不仅平滑了空调系统的功率曲线，实现了电网调峰的目标，同时降低了空调系统的运行费用，具有良好的经济效益。与传统的主机优先和融冰优先方法相比，该方法的功率平滑效果和经济效益都更好。</p>
+              <p lang="en">The unreasonable operation of air conditioning will increase the total energy consumption of
+                buildings and the load difference between peak and valley of power grid, then affect the safety of
+                power grid operation. To solve this problem, an optimization method of operation strategy for ice
+                storage air conditioning system based on deep deterministic policy gradient (DDPG) algorithm is
+                proposed. With the goals of smoothing the power curve of ice storage air conditioning system and
+                minimizing the operation cost of the system, the operation power of chiller and ice storage tank
+                at each time is calculated. The simulation results show that the proposed method is an efficient
+                method. On the one hand, it smooths the power curve of the air conditioning system, and achieves
+                the goal of peak regulation of power grid. On the other hand, it reduces the operating cost of the
+                air conditioning system, and has good economic benefits. Compared with the traditional methods of
+                chillers priority and ice melting priority, this method has better power smoothing effect and
+                economic benefits.</p>
+            </details>
+          </div>
+        </div>
+      </article>
+    </section>
+    <hr>
+    <footer>Website layout adapted from templates by
+      <a href="https://jonbarron.info/">Jon Barron</a> and
+      <a href="https://www.cs.cmu.edu/~dpathak/">Deepak Pathak</a>.
+    </footer>
+  </main>
+</body>
+</html>
